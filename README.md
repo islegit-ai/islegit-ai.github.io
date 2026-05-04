@@ -18,7 +18,7 @@ The site is intentionally build-step-free: a single HTML entry point loads React
 
 | File               | Purpose                                                   |
 | ------------------ | --------------------------------------------------------- |
-| `islegit.html`     | Entry point. Loads React, Babel, and the JSX modules.     |
+| `index.html`       | Entry point. Loads React, Babel, and the JSX modules.     |
 | `app.jsx`          | Top-level layout, sections, copy, and demo data.          |
 | `hexagon.jsx`      | Animated six-axis capability radar.                       |
 | `badge.jsx`        | Certificate badge component (Hex / Seal / Tier variants). |
@@ -33,10 +33,10 @@ No tooling required. Serve the directory with any static file server:
 
 ```sh
 python3 -m http.server 8000
-# then open http://localhost:8000/islegit.html
+# then open http://localhost:8000/
 ```
 
-Opening `islegit.html` directly via `file://` will not work — the JSX scripts are loaded over HTTP and Babel's in-browser transform requires same-origin fetches.
+Opening `index.html` directly via `file://` will not work — the JSX scripts are loaded over HTTP and Babel's in-browser transform requires same-origin fetches.
 
 ## Deployment
 
