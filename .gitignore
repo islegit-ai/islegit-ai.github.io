@@ -1,0 +1,34 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Editors / IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.netrwhist
+
+# Node (if tooling is added later)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# Logs and temp
+*.log
+.tmp/
+.cache/
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Build output (reserved — site is build-free today)
+dist/
+build/
